@@ -1,0 +1,101 @@
+<!DOCTYPE html><html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Collective Consultancy Associates UK Ltd</title>
+  <meta name="description" content="Collective Consultancy Associates UK Ltd – Health care consultancy supporting start-ups, small businesses, and self-employed care professionals across Lancashire and the UK." />  <!-- Tailwind CDN -->  <script src="https://cdn.tailwindcss.com"></script>  <!-- Google Font -->  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">  <style>
+    body { font-family: 'Inter', sans-serif; }
+  </style></head>
+<body class="bg-slate-50 text-slate-800">  <!-- Header -->  <header class="bg-white shadow-sm">
+    <div class="max-w-7xl mx-auto px-6 py-5 flex justify-between items-center">
+      <h1 class="text-xl font-semibold text-slate-900">Collective Consultancy Associates UK Ltd</h1>
+      <nav class="hidden md:flex gap-8 text-sm font-medium">
+        <a href="#services" class="hover:text-blue-700">Services</a>
+        <a href="#about" class="hover:text-blue-700">About Us</a>
+        <a href="#contact" class="hover:text-blue-700">Contact</a>
+      </nav>
+    </div>
+  </header>  <!-- Hero Section -->  <section class="bg-gradient-to-br from-blue-700 to-blue-900 text-white">
+    <div class="max-w-7xl mx-auto px-6 py-24 grid md:grid-cols-2 gap-12 items-center">
+      <div>
+        <h2 class="text-4xl md:text-5xl font-bold leading-tight mb-6">Supporting Growth & Excellence in Health Care Businesses</h2>
+        <p class="text-lg text-blue-100 mb-8">
+          Expert health care consultancy providing practical advice, strategic planning, and tailored support for start-ups, small businesses, and self-employed care professionals.
+        </p>
+        <a href="#contact" class="inline-block bg-white text-blue-800 font-semibold px-8 py-4 rounded-2xl shadow hover:bg-blue-50 transition">Get in Touch</a>
+      </div>
+      <div class="hidden md:block">
+        <div class="bg-white/10 backdrop-blur rounded-2xl p-10">
+          <p class="text-xl font-medium">Based in Lancashire</p>
+          <p class="mt-3 text-blue-100">Working with health care providers across the UK</p>
+        </div>
+      </div>
+    </div>
+  </section>  <!-- Services -->  <section id="services" class="py-24">
+    <div class="max-w-7xl mx-auto px-6">
+      <h3 class="text-3xl font-bold text-center mb-14">Our Services</h3><div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-8">
+    <div class="bg-white rounded-2xl p-8 shadow">
+      <h4 class="font-semibold text-lg mb-3">Specialised Consultants</h4>
+      <p class="text-slate-600">Access experienced health care consultants with in-depth industry knowledge and regulatory understanding.</p>
+    </div>
+
+    <div class="bg-white rounded-2xl p-8 shadow">
+      <h4 class="font-semibold text-lg mb-3">Growth & Development</h4>
+      <p class="text-slate-600">Practical support to help businesses grow sustainably, improve quality, and strengthen operations.</p>
+    </div>
+
+    <div class="bg-white rounded-2xl p-8 shadow">
+      <h4 class="font-semibold text-lg mb-3">Project Planning & Execution</h4>
+      <p class="text-slate-600">Structured planning and delivery of health care projects from concept through to completion.</p>
+    </div>
+
+    <div class="bg-white rounded-2xl p-8 shadow">
+      <h4 class="font-semibold text-lg mb-3">Policies & Procedures</h4>
+      <p class="text-slate-600">Individual or bundled policies and procedures tailored to your service, compliant and easy to implement.</p>
+    </div>
+
+    <div class="bg-white rounded-2xl p-8 shadow">
+      <h4 class="font-semibold text-lg mb-3">Resources & Tools</h4>
+      <p class="text-slate-600">Custom tools, templates, and resources designed to support effective business growth and compliance.</p>
+    </div>
+
+    <div class="bg-white rounded-2xl p-8 shadow">
+      <h4 class="font-semibold text-lg mb-3">Strategic Planning</h4>
+      <p class="text-slate-600">Helping you remain relevant, competitive, and responsive within the evolving health care sector.</p>
+    </div>
+  </div>
+
+  <div class="mt-12 bg-white rounded-2xl p-8 shadow">
+    <h4 class="font-semibold text-lg mb-3">Support for Self-Employed Care Workers</h4>
+    <p class="text-slate-600">Guidance, compliance support, and practical advice for self-employed care professionals at every stage.</p>
+  </div>
+</div>
+
+  </section>  <!-- About -->  <section id="about" class="bg-slate-100 py-24">
+    <div class="max-w-5xl mx-auto px-6 text-center">
+      <h3 class="text-3xl font-bold mb-8">About Us</h3>
+      <p class="text-lg text-slate-700 leading-relaxed">
+        Collective Consultancy Associates UK Ltd is a Lancashire-based health care consultancy with directors who bring a wealth of knowledge and hands-on experience within the health care industry. We are passionate about supporting start-ups and small businesses to develop strong foundations, meet regulatory requirements, and achieve sustainable growth.
+      </p>
+    </div>
+  </section>  <!-- Contact -->  <section id="contact" class="py-24">
+    <div class="max-w-4xl mx-auto px-6 text-center">
+      <h3 class="text-3xl font-bold mb-10">Contact Us</h3><div class="bg-white rounded-2xl p-10 shadow">
+    <p class="text-lg mb-6">We would love to discuss how we can support your business.</p>
+
+    <div class="space-y-4 text-slate-700">
+      <p><strong>Email:</strong> <a href="mailto:consultants@CCAUKLtd.co.uk" class="text-blue-700 hover:underline">consultants@CCAUKLtd.co.uk</a></p>
+      <p><strong>Facebook:</strong> <a href="https://www.facebook.com/collectiveconsutancyassociatesuk" target="_blank" class="text-blue-700 hover:underline">collectiveconsutancyassociatesuk</a></p>
+      <p><strong>Location:</strong> Lancashire, United Kingdom</p>
+    </div>
+  </div>
+</div>
+
+  </section>  <!-- Footer -->  <footer class="bg-slate-900 text-slate-300">
+    <div class="max-w-7xl mx-auto px-6 py-8 text-center text-sm">
+      <p>&copy; <span id="year"></span> Collective Consultancy Associates UK Ltd. All rights reserved.</p>
+    </div>
+  </footer>  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script></body>
+</html>
